@@ -1,4 +1,4 @@
-const CACHE='north-v004';
+const CACHE='north-v005';
 const ROOT=new URL('./',self.location.href).href;
 const FILES=['./','./index.html','./manifest-v04.json','./north-v04-192.png','./north-v04-512.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
