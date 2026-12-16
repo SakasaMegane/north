@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "NORTH - THE LIVING AI",
+  "short_name": "NORTH",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03121f",
+  "theme_color": "#03121f",
+  "icons": [
+    {
+      "src": "north-v04-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "north-v04-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
